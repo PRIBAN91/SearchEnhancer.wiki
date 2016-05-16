@@ -1,1 +1,5 @@
-Welcome to the SearchEnhancer wiki!
+Welcome to the Search Enhancer wiki!
+
+It is an API for faster and most relevant search of list of items/products in you website/shop. This can be used in any Brick-and-mortar store, any E-commerce platform, any catalog based websites and company internal portals.
+
+This API/Microservice is very easy to consume and get response in JSON array format. For more details, read through.
