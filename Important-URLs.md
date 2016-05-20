@@ -1,0 +1,5 @@
+There are two URLs that can be consumed in this application. They are :  
+
+1. **IP_Address_Of_Hosted_Application:Port_Number/SearchCall** : The SearchCall method can be called on every KeyUp function. It can be consumed using AJAX from either Javascript or Jquery. The parameter expected is this URL is `searchString`, which is the **String typed** by the user after each key up. The response will be a **JSON array** named `SuggestionList`. The number of suggestions can be manipulated in the code.
+
+2. **IP_Address_Of_Hosted_Application:Port_Number/SearchEntered** : The SearchCall method can be called after Enter button is pressed. It can be consumed using AJAX from either Javascript or Jquery. The parameter expected is this URL is `searchString`, which is the **String after Enter is pressed** by the user. The response will be a **JSON array** named `SearchedList`. The number of suggestions can be manipulated in the code.
