@@ -16,7 +16,7 @@
 8. Insert few records in the table according to your choice. For inserting records from a Text(.txt) or CSV(.csv) file, you can use Insertlist.java by adding a main method and changing the location of you file in ReadFile.java.
 9. You can Run the application as : Right Click on the project --> Run As --> Run on server. Then continue with the Tomcat server installed.
 10. You can also put the SearchEnhancer.war application in following path of your Tomcat installed directory.  
-	Path : D:\apache-tomcat-8.0.27\webapps
+	Path :<Tomcat Installed Directory>\webapps\
 11. Make sure you configure your Tomcat heap size according to the size and amount of data. Set setenv.bat for Windows or setenv.sh for Linux. 
 12. Execute Catalina.bat/.sh 
 13. Hit the URL : **http://localhost:8080/SearchEnhancer/** . This is just for demo purpose. You can modify the jquery according to your needs.  
